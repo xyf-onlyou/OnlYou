@@ -1,16 +1,16 @@
-const CACHE_NAME = 'zika-pwa-v13';
+const CACHE_NAME = 'zika-pwa-v14';
 
 const APP_SHELL = [
   './',
   './index.html',
-  './manifest.webmanifest?v=13',
-  './favicon.png?v=13',
-  './favicon.ico?v=13',
-  './icons/icon-192.png?v=13',
-  './icons/icon-512.png?v=13',
-  './icons/icon-maskable-192.png?v=13',
-  './icons/icon-maskable-512.png?v=13',
-  './icons/apple-touch-icon.png?v=13',
+  './manifest.webmanifest?v=14',
+  './favicon.png?v=14',
+  './favicon.ico?v=14',
+  './icons/icon-192.png?v=14',
+  './icons/icon-512.png?v=14',
+  './icons/icon-maskable-192.png?v=14',
+  './icons/icon-maskable-512.png?v=14',
+  './icons/apple-touch-icon.png?v=14',
 ];
 
 const DEV_PREFIXES = ['/@', '/src/', '/node_modules/', '/__vite'];
